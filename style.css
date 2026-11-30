@@ -1,0 +1,57 @@
+
+body {
+    font-family: Georgia, serif;
+    color: #4A3038;
+    background-color: #FDF6F4;
+}
+
+h1, h3 {
+    font-size: 24px;
+    color: #800020;
+}
+
+.profile {
+    background-color: #F3E1E3;
+    padding: 30px;
+    width: 400px;
+    margin: auto;
+    text-align: center;
+}
+
+#my-name {
+    font-size: 30px;
+    color: #800020;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.description {
+    font-size: 17px;
+    font-family: Georgia, serif;
+}
+
+.profile p {
+    color: #704653;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #800020;
+    color: white;
+}
+
+button:focus {
+    border: 3px solid #D4A5A5;
+}
+
+h1 {
+    text-transform: uppercase;
+}
+
+button {
+    font-size: 16px;
+    padding: 12px 25px;
+    background-color: #D4A5A5;
+    color: white;
+    border: none;
+}
